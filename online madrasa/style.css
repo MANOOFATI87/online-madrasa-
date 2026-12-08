@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f7f0;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #0b5e2f;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* HERO / INTRODUCTION */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #0b5e2f;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #d4a017;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.hero-btns {
+    margin: 20px 0;
+}
+
+.btn-main {
+    background: #0b5e2f;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-2 {
+    background: white;
+    border: 2px solid #0b5e2f;
+    color: #0b5e2f;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #0b5e2f;
+}
+
+/* ABOUT */
+.about {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #0b5e2f;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.about > p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #0b5e2f;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* FORM */
+.form-section {
+    background: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.form-section h2 {
+    color: #0b5e2f;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.admission-form {
+    max-width: 500px;
+    margin: 25px auto 0;
+    background: #f0f7f0;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.admission-form label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 5px;
+    color: #0b5e2f;
+}
+
+.admission-form input,
+.admission-form select,
+.admission-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.admission-form textarea {
+    height: 80px;
+    resize: none;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #0b5e2f;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background: #084a24;
+}
+
+.note {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* INSTRUCTIONS */
+.instructions {
+    padding: 40px 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.instructions h2 {
+    text-align: center;
+    color: #0b5e2f;
+    margin-bottom: 20px;
+}
+
+.instructions ol li {
+    background: white;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+.instructions p {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #0b5e2f;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
